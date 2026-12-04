@@ -1,0 +1,16 @@
+
+# ==========================================
+# CODEOWNERS - BoBSpark PR Assistant
+# ==========================================
+
+# Default repository owner
+* @Amitkumar282
+
+# GitHub workflows and repository automation
+/.github/ @Amitkumar282
+
+# Project documentation
+*.md @Amitkumar282
+
+# CODEOWNERS file maintenance
+/.github/CODEOWNERS @Amitkumar282
